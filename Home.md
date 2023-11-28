@@ -10,5 +10,5 @@ Dependências utilizadas
 - Jakarta Validation
 
 
-[kaggle: Nike vs Adidas](https://www.kaggle.com/datasets/kaushiksuresh147/adidas-vs-nike)
+Dataset:[kaggle: Nike vs Adidas](https://www.kaggle.com/datasets/kaushiksuresh147/adidas-vs-nike)
 
